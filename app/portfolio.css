@@ -1,0 +1,6 @@
+.portfolio { max-width: 76rem; margin: auto; padding: clamp(1.5rem, 6vw, 6rem); font-family: Inter, system-ui, sans-serif; color: #20231f; }
+.portfolio h1 { font-size: clamp(2.5rem, 6vw, 5rem); letter-spacing: -.065em; margin: 0 0 2rem; }
+.portfolio section { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem; }
+.portfolio article { border-top: 1px solid; padding-top: 1rem; }
+.portfolio img { display: block; width: 100%; height: auto; }
+.portfolio p { white-space: pre-line; line-height: 1.65; }
